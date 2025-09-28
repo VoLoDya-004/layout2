@@ -1,0 +1,34 @@
+.location {
+    max-width: 1920px;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    @media (max-width: 1280px) {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    &__title {
+        font-size: max(20px, 2.08vw);
+        text-align: center;
+        margin: 0 0 14px;
+    }
+    &__body {
+        padding: 80px 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    &__description {
+        margin-bottom: 37px;
+        max-width: 490px;
+    }
+    &__map-image {
+        height: auto;
+        @media (max-width: 1280px) {
+            width: 100%;
+            max-width: 960px;
+        }
+    }
+}

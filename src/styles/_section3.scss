@@ -1,0 +1,47 @@
+.training-types {
+    position: relative;
+    background-color: black;
+    max-width: 1920px;
+    margin-inline: auto;
+    padding: 70px 4.4vw 120px;
+    @media (max-width: 767px) {
+        padding: 30px 4.4vw 80px;
+    }
+    &__list {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        display: grid;
+        gap: 60px;
+        grid-template-columns: repeat(6, 1fr);
+        @media (max-width: 1320px) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+        @media (max-width: 767px) {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+    }
+    &__item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: 32px;
+        padding-top: 90px;
+        background: url(/transparent-arrow-bottom-left.svg) 100% 0/80px no-repeat;
+        @media (max-width: 767px) {
+            padding-top: 60px;
+            row-gap: 10px;
+            background: url(/transparent-arrow-bottom-left.svg) 100% 0/50px no-repeat;
+        }
+        &-title {
+            margin: 0;
+            font-size: 16px;
+        }
+    }
+    &__image {
+        @media (max-width: 767px) {
+            max-width: 120px;
+        }
+    }
+}

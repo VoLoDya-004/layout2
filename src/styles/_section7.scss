@@ -1,0 +1,124 @@
+.calculute {
+    padding-block: 146px;
+    background-color: #131619;
+    @media (max-width: 1024px) {
+        padding-block: 46px;
+    }
+    &__inner {
+        display: flex;
+        align-items: center;
+        column-gap: 36px;
+        margin: 0 50px;
+        @media (max-width: 1024px) {
+            column-gap: 20px;
+        }
+        @media (max-width: 767px) {
+            flex-direction: column;
+            row-gap: 30px;
+        }
+    }
+    &__body {
+        max-width: 627px;
+        flex-grow: 1;
+    }
+    &__title {
+        margin: 0 0 16px;
+        line-height: 1.3;
+    }
+    &__description {
+        max-width: 385px;
+    }
+    &__form-body {
+        margin-bottom: 26px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px 30px;
+        @media (max-width: 1024px) {
+            grid-template-columns: 1fr;
+        }
+    }
+    &__input.wide {
+        grid-column: -1/1;
+    }
+    &__table {
+        position: relative;
+        border-collapse: collapse;
+        @media (max-width: 1024px) {
+            font-size: 14px;
+        }
+        & th {
+            padding-block: 20px;
+            text-align: left;
+            text-transform: uppercase;
+            color: white;
+            @media (max-width: 1024px) {
+                padding-block: 10px;
+            }
+        }
+        & td {
+            padding-block: 14px;
+            @media (max-width: 1024px) {
+                padding-block: 10px;
+            }
+        }
+        & tfoot {
+            padding: 33px 0 0;
+            color: white;
+            @media (max-width: 1024px) {
+                padding: 10px 0 0;
+            }
+        }
+        & :is(td, th) {
+            padding-right: 30px;
+            @media (max-width: 1024px) {
+                padding-right: 10px;
+            }
+            &:not(:first-child) {
+                padding-left: 30px;
+                @media (max-width: 1024px) {
+                    padding-left: 10px;
+                }
+            }
+            &:not(:last-child) {
+                border-right: 1px solid #707070;
+            }
+        }
+        & tbody td {
+            border-top: 1px solid #707070;
+        }
+        & tbody tr:last-child td:first-child {
+            position: relative;
+            &::after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                right: 0;
+                width: 70%;
+                height: 1px;
+                background-color: #707070;
+            }
+        }
+        &-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 610px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            &::before {
+                content: '';
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                translate: -50% -50%;
+                background-color: black;
+                border-radius: 50%;
+                width: 100%;
+                aspect-ratio: 1;
+                @media (max-width: 767px) {
+                    display: none;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,74 @@
+.banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 36px 70px;
+    min-height: calc(100vh - 90px);
+    color: white;
+    background-color: #131619;
+    @media (max-width: 1024px) {
+        padding-inline: 15px;
+    }
+    &__body {
+        text-transform: uppercase;
+        &-info {
+            display: flex;
+            align-items: end;
+            font-size: clamp(16px, 1.56vw, 30px);
+            line-height: 1.27;
+            font-weight: 700;
+            @media (max-width: 767px) {
+                margin-bottom: 5px;
+            }
+            &::before {
+                content: '';
+                width: clamp(60px, 10.1vw, 194px);
+                aspect-ratio: 1;
+                margin-right: 30px;
+                background: url('/public/bold-arrow-down-right.png') center/contain no-repeat;
+                @media (max-width: 767px) {
+                    margin-right: 10px;
+                }
+            }
+        }
+    }
+    &__title {
+        font-size: min(18.75vw, 360px);
+        line-height: 1;
+        margin: 0;
+    }
+    &__pagination-list {
+        display: flex;
+        justify-content: center;
+        padding: 0;
+    }
+    &__pagination-item {
+        display: flex;
+        list-style: none;
+    }
+    &__pagination-button {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        padding: 7px;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+        &:not(.is-current):hover::after {
+            border-color: #C4C4C4;
+        }
+        &.is-current::after {
+            background-color: white;
+            border-radius: 50%;
+        }
+        &::after {
+            content: '';
+            width: 10px;
+            aspect-ratio: 1;
+            border: 1px solid white;
+            border-radius: 50%;
+            transition: .2s;
+        }
+    }
+}
+

@@ -1,0 +1,102 @@
+.join-us {
+    background-color: #131619;
+    &__video {
+        width: 100%;
+        max-width: 960px;
+        height: auto;
+    }
+    &__video-wrapper {
+        padding: 150px 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        background: url('/join-us-bg.jpg') center/cover no-repeat #C4C4C4;
+    }
+    &__video-play-button {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        translate: -50% -50%;
+        width: 200px;
+        aspect-ratio: 1;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        background-color: transparent;
+        border-radius: 50%;
+        border: 1px solid white;
+        color: white;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 700;
+        text-transform: uppercase;
+        @media (max-width: 767px) {
+            width: 140px;
+        }
+        &:hover {
+            background-color: #c4c4c49d;
+            border: 1px solid #c4c4c49d;
+            color: black;
+        }
+    }
+    &__body {
+        padding-bottom: 150px;
+        @media (max-width: 1024px) {
+            padding-bottom: 80px;
+        }
+    }
+    &__title {
+        font-size: clamp(64px, 9.37vw, 180px);
+        line-height: 1;
+        margin: 0;
+        text-align: center;
+        margin-top: -0.4em;
+        position: relative;
+        margin-bottom: 130px;
+        @media (max-width: 1024px) {
+            margin-bottom: 40px;
+        }
+        &::after {
+            content: '';
+            height: 0.7em;
+            aspect-ratio: 1;
+            display: inline-block;
+            background: url(/bold-arrow-down-right.png) center/contain no-repeat;
+            transform: rotate(-90deg);
+            margin-left: 0.14em;
+        }
+    }
+    &__form-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;    
+        margin-bottom: 48px;
+    }
+    &__form-title {
+        margin: 0;
+        text-transform: uppercase;
+        font-size: 20px;
+        line-height: 1.65;
+        color: white;
+    }
+    &__form-subtitle {
+        text-transform: uppercase;
+        line-height: 1.65;
+        text-align: center;
+    }
+    &__form-input {
+        max-width: 400px;
+    }
+    &__form-body {
+        display: flex;
+        justify-content: center;
+        column-gap: 20px;
+        @media (max-width: 767px) {
+            flex-direction: column;
+            row-gap: 20px;
+            align-items: center;
+            margin-inline: 20px;
+        }
+    }
+}
